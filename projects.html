@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مشاريع وأعمال يوسف شبل - Full Stack Web Developer">
+    <meta name="author" content="Youssef Shebel">
+
+    <title>المشاريع والأعمال | Youssef Shebel</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./fontawesome-free-7.3.1-web/css/all.min.css">
+    <link rel="stylesheet" href="./projects.css">
+</head>
+
+<body class="projects-page">
+
+    <div id="scroll-progress"></div>
+
+    <!-- HEADER -->
+    <header class="projects-header">
+
+        <nav class="navbar">
+            <div class="container navbar-content">
+
+                <!-- CONTACT BUTTON -->
+                <a href="./contact.html" class="nav-contact">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>تواصل معي</span>
+                    <i class="fa-solid fa-arrow-up-left-from-circle"></i>
+                </a>
+
+                <!-- MOBILE MENU BUTTON -->
+                <button class="menu-toggle" type="button"
+                    aria-label="فتح القائمة"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <!-- NAVIGATION LINKS -->
+                <ul class="nav-links" id="nav-links">
+
+                    <li>
+                        <a href="./index.html">
+                            <i class="fa-solid fa-house"></i>
+                            <span>الرئيسية</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./about.html">
+                            <i class="fa-solid fa-user"></i>
+                            <span>نبذة عني</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./skills.html">
+                            <i class="fa-solid fa-code"></i>
+                            <span>المهارات والتقنيات</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./services.html">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <span>الخدمات البرمجية</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./projects.html" class="active" aria-current="page">
+                            <i class="fa-solid fa-folder-open"></i>
+                            <span>المشاريع والأعمال</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./experience.html">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <span>الخبرات</span>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="./contact.html">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>تواصل معي</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- LOGO -->
+                <a href="./index.html" class="nav-logo">
+                    <img src="./images/Glossy YS Full Stack Developer Logo.png"
+                        alt="Youssef Shebel Logo">
+                </a>
+
+            </div>
+        </nav>
+
+        <!-- HERO -->
+        <section class="projects-hero">
+
+            <div class="projects-hero-pattern"></div>
+            <div class="projects-hero-glow"></div>
+
+            <div class="container projects-hero-container">
+
+                <div class="projects-hero-content">
+
+                    <span class="projects-label">
+                        <i class="fa-solid fa-code"></i>
+                        MY PORTFOLIO
+                    </span>
+
+                    <h1>
+                        مشاريع تحوّل
+                        <span>الأفكار إلى واقع</span>
+                    </h1>
+
+                    <p>
+                        مجموعة من المواقع والمشاريع البرمجية التي عملت عليها،
+                        تجمع بين التصميم الاحترافي، تجربة المستخدم،
+                        والتطوير التقني المتكامل.
+                    </p>
+
+                    <div class="projects-hero-actions">
+
+                        <a href="#all-projects" class="projects-main-btn">
+                            استكشف المشاريع
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </a>
+
+                        <a href="./contact.html" class="projects-secondary-btn">
+                            ابدأ مشروعك
+                        </a>
+
+                    </div>
+
+                    <div class="projects-hero-meta">
+
+                        <div>
+                            <strong>05</strong>
+                            <span>مشاريع معروضة</span>
+                        </div>
+
+                        <div class="meta-divider"></div>
+
+                        <div>
+                            <strong>Web</strong>
+                            <span>Website Development</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="projects-hero-visual">
+
+                    <div class="hero-orbit orbit-one"></div>
+                    <div class="hero-orbit orbit-two"></div>
+
+                    <div class="hero-code-card">
+
+                        <div class="code-card-top">
+
+                            <div class="code-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+
+                            <span>my-projects.js</span>
+
+                        </div>
+
+                        <div class="code-content" dir="ltr">
+                            <p><span class="code-purple">const</span> developer = {</p>
+                            <p class="code-indent">name: <span class="code-green">"Youssef Shebel"</span>,</p>
+                            <p class="code-indent">role: <span class="code-green">"Full Stack Developer"</span>,</p>
+                            <p class="code-indent">projects: <span class="code-orange">05</span>,</p>
+                            <p class="code-indent">passion: <span class="code-green">"Building for the web"</span></p>
+                            <p>};</p>
+                            <br>
+                            <p><span class="code-purple">return</span> developer.projects;</p>
+                        </div>
+
+                        <div class="code-card-footer">
+                            <span>
+                                <i class="fa-solid fa-circle-check"></i>
+                                Projects Ready
+                            </span>
+                            <span>100%</span>
+                        </div>
+
+                    </div>
+
+                    <div class="hero-floating-tag tag-top">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <span>Web Development</span>
+                    </div>
+
+                    <div class="hero-floating-tag tag-bottom">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Creative Solutions</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </header>
+
+    <main>
+
+        <!-- PROJECTS -->
+        <section class="projects-section" id="all-projects">
+
+            <div class="container">
+
+                <div class="projects-section-heading">
+
+                    <div>
+                        <span class="section-eyebrow">SELECTED WORK</span>
+                        <h2>أعمالي <strong>ومشاريعي</strong></h2>
+                        <p>
+                            تصفح مجموعة من المواقع التي قمت بتطويرها والعمل عليها.
+                        </p>
+                    </div>
+
+                    <div class="projects-heading-number">
+                        <span>01 — 05</span>
+                        <div></div>
+                    </div>
+
+                </div>
+
+                <!-- FILTERS -->
+                <div class="projects-filters" role="group" aria-label="تصفية المشاريع">
+
+                    <button class="filter-btn active"
+                        type="button"
+                        data-filter="all"
+                        aria-pressed="true">
+                        جميع المشاريع
+                    </button>
+
+                    <button class="filter-btn"
+                        type="button"
+                        data-filter="academy"
+                        aria-pressed="false">
+                        الأكاديميات
+                    </button>
+
+                    <button class="filter-btn"
+                        type="button"
+                        data-filter="business"
+                        aria-pressed="false">
+                        الشركات
+                    </button>
+
+                    <button class="filter-btn"
+                        type="button"
+                        data-filter="web"
+                        aria-pressed="false">
+                        مشاريع ويب
+                    </button>
+
+                </div>
+
+                <!-- PROJECT GRID -->
+                <div class="projects-grid">
+
+                    <!-- PROJECT 01 -->
+                    <article class="project-card" data-category="academy">
+
+                        <div class="project-preview preview-alqurta">
+
+                            <div class="browser-bar">
+                                <div class="browser-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+
+                                <div class="browser-address">
+                                    algrenta-academy.vercel.app
+                                </div>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </div>
+
+                            <div class="preview-content">
+
+                                <div class="preview-nav">
+                                    <span class="preview-brand">ALQURTA</span>
+
+                                    <div class="preview-nav-links">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+
+                                <div class="preview-hero">
+                                    <span class="preview-small">WELCOME TO</span>
+                                    <strong>ALQURTA<br>ACADEMY</strong>
+                                    <span class="preview-line"></span>
+                                    <div class="preview-pill">DISCOVER MORE</div>
+                                </div>
+
+                                <div class="preview-bottom">
+                                    <span></span><span></span><span></span>
+                                </div>
+
+                            </div>
+
+                            <span class="preview-index">01</span>
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-topline">
+                                <span class="project-category">SPORTS ACADEMY</span>
+                                <span class="project-number">01 / 05</span>
+                            </div>
+
+                            <h3>ALQURTA ACADEMY</h3>
+
+                            <p>
+                                موقع أكاديمية رياضية يعرض الأنشطة والخدمات
+                                والاشتراكات والمعلومات الخاصة بالأكاديمية.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Website</span>
+                                <span>Responsive</span>
+                                <span>UI Design</span>
+                            </div>
+
+                            <a href="https://algrenta-academy.vercel.app/"
+                                class="project-link"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                زيارة المشروع
+                                <i class="fa-solid fa-arrow-up-left-from-circle"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJECT 02 -->
+                    <article class="project-card" data-category="web">
+
+                        <div class="project-preview preview-react">
+
+                            <div class="browser-bar">
+                                <div class="browser-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+
+                                <div class="browser-address">
+                                    react-project-very-good.vercel.app
+                                </div>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </div>
+
+                            <div class="preview-content">
+
+                                <div class="react-preview-layout">
+
+                                    <div class="react-sidebar">
+                                        <span></span><span></span><span></span><span></span>
+                                    </div>
+
+                                    <div class="react-main">
+                                        <div class="react-heading"></div>
+                                        <div class="react-description"></div>
+
+                                        <div class="react-boxes">
+                                            <span></span><span></span><span></span>
+                                        </div>
+
+                                        <div class="react-large-box"></div>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <span class="preview-index">02</span>
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-topline">
+                                <span class="project-category">WEB PROJECT</span>
+                                <span class="project-number">02 / 05</span>
+                            </div>
+
+                            <h3>REACT PROJECT</h3>
+
+                            <p>
+                                مشروع ويب مبني باستخدام React،
+                                مع التركيز على تنظيم الواجهة وبناء مكونات قابلة لإعادة الاستخدام.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Frontend</span>
+                                <span>Web</span>
+                            </div>
+
+                            <a href="https://react-project-very-good.vercel.app/"
+                                class="project-link"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                زيارة المشروع
+                                <i class="fa-solid fa-arrow-up-left-from-circle"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJECT 03 -->
+                    <article class="project-card" data-category="business">
+
+                        <div class="project-preview preview-rowad">
+
+                            <div class="browser-bar">
+                                <div class="browser-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+
+                                <div class="browser-address">
+                                    rowad-digital.vercel.app
+                                </div>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </div>
+
+                            <div class="preview-content">
+
+                                <div class="rowad-preview">
+
+                                    <div class="rowad-top">
+                                        <span>ROWAD</span>
+                                        <div><i></i><i></i><i></i></div>
+                                    </div>
+
+                                    <div class="rowad-body">
+                                        <span>DIGITAL SOLUTIONS</span>
+                                        <strong>GROW YOUR<br>BUSINESS</strong>
+                                        <div class="rowad-button"></div>
+                                    </div>
+
+                                    <div class="rowad-shape"></div>
+
+                                </div>
+
+                            </div>
+
+                            <span class="preview-index">03</span>
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-topline">
+                                <span class="project-category">BUSINESS WEBSITE</span>
+                                <span class="project-number">03 / 05</span>
+                            </div>
+
+                            <h3>ROWAD DIGITAL</h3>
+
+                            <p>
+                                موقع تعريفي لمؤسسة رقمية، يقدم الخدمات
+                                والمعلومات بطريقة منظمة وواجهة متجاوبة.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Business</span>
+                                <span>Responsive</span>
+                                <span>Frontend</span>
+                            </div>
+
+                            <a href="https://rowad-digital.vercel.app/"
+                                class="project-link"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                زيارة المشروع
+                                <i class="fa-solid fa-arrow-up-left-from-circle"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJECT 04 -->
+                    <article class="project-card" data-category="business">
+
+                        <div class="project-preview preview-rowads">
+
+                            <div class="browser-bar">
+                                <div class="browser-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+
+                                <div class="browser-address">
+                                    rowads.vercel.app
+                                </div>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </div>
+
+                            <div class="preview-content">
+
+                                <div class="rowads-preview">
+
+                                    <div class="rowads-header">
+                                        <span>ROWADS</span>
+                                        <i class="fa-solid fa-bars"></i>
+                                    </div>
+
+                                    <div class="rowads-body">
+
+                                        <div class="rowads-copy">
+                                            <span>SMART WEB EXPERIENCE</span>
+                                            <strong>BUILD<br>YOUR IDEA</strong>
+                                            <i></i>
+                                        </div>
+
+                                        <div class="rowads-visual">
+                                            <div></div>
+                                            <span></span>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <span class="preview-index">04</span>
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-topline">
+                                <span class="project-category">WEB PROJECT</span>
+                                <span class="project-number">04 / 05</span>
+                            </div>
+
+                            <h3>ROWADS</h3>
+
+                            <p>
+                                مشروع ويب مستقل ضمن مجموعة الأعمال،
+                                يمكن استكشاف تفاصيله من خلال الموقع المباشر.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Website</span>
+                                <span>Web Design</span>
+                                <span>Development</span>
+                            </div>
+
+                            <a href="https://rowads.vercel.app/"
+                                class="project-link"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                زيارة المشروع
+                                <i class="fa-solid fa-arrow-up-left-from-circle"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJECT 05 -->
+                    <article class="project-card" data-category="web">
+
+                        <div class="project-preview preview-ruaadsa">
+
+                            <div class="browser-bar">
+                                <div class="browser-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+
+                                <div class="browser-address">
+                                    ruaadsa.vercel.app
+                                </div>
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </div>
+
+                            <div class="preview-content">
+
+                                <div class="ruaadsa-preview">
+
+                                    <div class="ruaadsa-header">
+                                        <span>RUAAADSA</span>
+                                        <div><i></i><i></i><i></i></div>
+                                    </div>
+
+                                    <div class="ruaadsa-body">
+                                        <span>CREATIVE DIGITAL SPACE</span>
+                                        <strong>DESIGN.<br>DEVELOP.<br>CREATE.</strong>
+                                        <div class="ruaadsa-line"></div>
+                                    </div>
+
+                                    <div class="ruaadsa-circles">
+                                        <i></i><i></i><i></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <span class="preview-index">05</span>
+
+                        </div>
+
+                        <div class="project-info">
+
+                            <div class="project-topline">
+                                <span class="project-category">WEB PROJECT</span>
+                                <span class="project-number">05 / 05</span>
+                            </div>
+
+                            <h3>RUAAADSA</h3>
+
+                            <p>
+                                مشروع ويب إضافي ضمن معرض الأعمال،
+                                مع إمكانية زيارة النسخة المنشورة واستكشافها.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Website</span>
+                                <span>Development</span>
+                                <span>Web</span>
+                            </div>
+
+                            <a href="https://ruaadsa.vercel.app/"
+                                class="project-link"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                زيارة المشروع
+                                <i class="fa-solid fa-arrow-up-left-from-circle"></i>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="projects-empty" hidden>
+                    لا توجد مشاريع في هذا التصنيف حاليًا.
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CTA -->
+        <section class="projects-cta">
+
+            <div class="container">
+
+                <div class="projects-cta-content">
+
+                    <div class="cta-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <span>HAVE A PROJECT IN MIND?</span>
+
+                    <h2>
+                        عندك فكرة مشروع؟
+                        <strong>خلينا ننفذها.</strong>
+                    </h2>
+
+                    <p>
+                        أقدر أساعدك في تطوير موقع ويب احترافي
+                        يناسب احتياجات مشروعك ويقدم تجربة استخدام مميزة.
+                    </p>
+
+                    <a href="./contact.html" class="cta-contact-btn">
+                        تواصل معي الآن
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="projects-footer">
+
+        <div class="container">
+
+            <div class="projects-footer-content">
+
+                <div class="projects-footer-brand">
+
+                    <a href="./index.html">
+                        <img src="./images/Glossy YS Full Stack Developer Logo.png"
+                            alt="Youssef Shebel">
+                    </a>
+
+                    <p>
+                        يوسف شبل | Full Stack Web Developer
+                        <br>
+                        أعمل على تطوير مواقع ويب متكاملة وعصرية.
+                    </p>
+
+                </div>
+
+                <div class="projects-footer-links">
+
+                    <h3>روابط سريعة</h3>
+
+                    <a href="./index.html">الرئيسية</a>
+                    <a href="./about.html">نبذة عني</a>
+                    <a href="./skills.html">المهارات والتقنيات</a>
+                    <a href="./services.html">الخدمات البرمجية</a>
+                    <a href="./projects.html" aria-current="page">المشاريع والأعمال</a>
+                    <a href="./experience.html">الخبرات</a>
+
+                </div>
+
+                <div class="projects-footer-contact">
+
+                    <h3>تواصل معي</h3>
+
+                    <a href="mailto:yosefshipl049@gmail.com">
+                        <i class="fa-regular fa-envelope"></i>
+                        yosefshipl049@gmail.com
+                    </a>
+
+                    <a href="tel:01215256958">
+                        <i class="fa-solid fa-phone"></i>
+                        01215256958
+                    </a>
+
+                    <a href="tel:01208966725">
+                        <i class="fa-solid fa-phone"></i>
+                        01208966725
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="projects-footer-bottom">
+                <p>© <span class="current-year">2026</span> Youssef Shebel. All Rights Reserved.</p>
+                <span>Designed & Developed with care.</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="./main.js"></script>
+    <script src="./projects.js"></script>
+
+</body>
+</html>

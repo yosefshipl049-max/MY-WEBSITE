@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل مع يوسف شبل - Full Stack Web Developer">
+
+    <title>تواصل معي | Youssef Shebl</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./fontawesome-free-7.3.1-web/css/all.min.css">
+    <link rel="stylesheet" href="./contact.css">
+</head>
+
+<body class="contact-page">
+    <div id="scroll-progress"></div>
+
+
+    <main class="contact-screen">
+
+        <!-- RIGHT SIDE -->
+        <section class="contact-intro-panel">
+
+            <a href="./index.html" class="contact-logo">
+                <img src="./images/Glossy YS Full Stack Developer Logo.png" alt="Youssef Shebl">
+            </a>
+
+            <div class="intro-content">
+
+                <span class="intro-eyebrow">
+                    <i class="fa-solid fa-code"></i>
+                    FULL STACK WEB DEVELOPER
+                </span>
+
+                <h1>
+                    خلينا نبني
+                    <span>حاجة مميزة</span>
+                    مع بعض.
+                </h1>
+
+                <p>
+                    أنا يوسف شبل، مطور مواقع Full Stack.
+                    أعمل على تحويل الأفكار إلى مواقع ويب متكاملة،
+                    تجمع بين التصميم الاحترافي والأداء القوي
+                    وتجربة الاستخدام المميزة.
+                </p>
+
+                <div class="intro-features">
+
+                    <div>
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <span>تطوير مواقع الويب</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Front-End & Back-End</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-database"></i>
+                        <span>قواعد البيانات والتكامل</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <span>تصميم متجاوب</span>
+                    </div>
+
+                </div>
+
+                <div class="intro-bottom">
+                    <span>لديك مشروع أو فكرة؟</span>
+                    <strong>أنا جاهز أسمع منك.</strong>
+                </div>
+
+            </div>
+
+            <div class="intro-footer">
+                <span>© 2026 Youssef Shebl</span>
+                <span>Designed & Developed by Youssef Shebl</span>
+            </div>
+
+        </section>
+
+
+        <!-- LEFT SIDE -->
+        <section class="contact-form-panel">
+
+            <div class="form-container">
+
+                <a href="./index.html" class="mobile-logo">
+                    <img src="./images/Glossy YS Full Stack Developer Logo.png" alt="Youssef Shebl">
+                </a>
+
+                <div class="form-heading">
+
+                    <span class="form-welcome">
+                        WELCOME
+                    </span>
+
+                    <h2>يسعدني تواصلك 👋</h2>
+
+                    <p>
+                        املأ البيانات التالية وسأكون سعيدًا
+                        بالتواصل معك ومناقشة فكرتك.
+                    </p>
+
+                </div>
+
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">الاسم بالكامل</label>
+
+                        <div class="input-box">
+                            <i class="fa-regular fa-user"></i>
+
+                            <input type="text" id="name" name="name" placeholder="اكتب اسمك بالكامل" required>
+                        </div>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="email">البريد الإلكتروني</label>
+
+                        <div class="input-box">
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                        </div>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="phone">رقم الهاتف</label>
+
+                        <div class="input-box">
+                            <i class="fa-solid fa-phone"></i>
+
+                            <input type="tel" id="phone" name="phone" placeholder="أدخل رقم هاتفك">
+                        </div>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="subject">موضوع التواصل</label>
+
+                        <div class="input-box">
+                            <i class="fa-solid fa-briefcase"></i>
+
+                            <select id="subject" name="subject" required>
+                                <option value="" disabled selected>
+                                    اختر سبب التواصل
+                                </option>
+                                <option value="تطوير موقع ويب جديد">
+                                    تطوير موقع ويب جديد
+                                </option>
+                                <option value="تطوير موقع موجود">
+                                    تطوير موقع موجود
+                                </option>
+                                <option value="استفسار برمجي">
+                                    استفسار برمجي
+                                </option>
+                                <option value="تعاون في مشروع">
+                                    تعاون في مشروع
+                                </option>
+                                <option value="أخرى">أخرى</option>
+                            </select>
+                        </div>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="message">رسالتك</label>
+
+                        <div class="input-box textarea-box">
+                            <i class="fa-regular fa-message"></i>
+
+                            <textarea id="message" name="message" rows="4" placeholder="اكتب تفاصيل رسالتك هنا..."
+                                required></textarea>
+                        </div>
+                    </div>
+
+
+                    <button type="submit" class="submit-button">
+                        <span>إرسال الرسالة</span>
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </button>
+
+                </form>
+
+
+                <div class="form-divider">
+                    <span>أو تواصل معي مباشرة</span>
+                </div>
+
+
+                <div class="direct-contact">
+
+                    <a href="mailto:yosefshipl049@gmail.com">
+                        <i class="fa-regular fa-envelope"></i>
+                        yosefshipl049@gmail.com
+                    </a>
+
+                    <div class="phone-links">
+                        <a href="tel:01215256958">
+                            <i class="fa-solid fa-phone"></i>
+                            01215256958
+                        </a>
+
+                        <a href="tel:01208966725">
+                            <i class="fa-solid fa-phone"></i>
+                            01208966725
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <a href="./index.html" class="back-home">
+                    <i class="fa-solid fa-arrow-right"></i>
+                    العودة إلى الصفحة الرئيسية
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script>
+        const contactForm = document.getElementById("contactForm");
+
+        contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const phone = document.getElementById("phone").value.trim();
+            const subject = document.getElementById("subject").value;
+            const message = document.getElementById("message").value.trim();
+
+            const body = `
+الاسم: ${name}
+البريد الإلكتروني: ${email}
+رقم الهاتف: ${phone}
+
+موضوع التواصل: ${subject}
+
+الرسالة:
+${message}
+            `;
+
+            const mailto =
+                `mailto:yosefshipl049@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+            window.location.href = mailto;
+        });
+    </script>
+
+</body>
+
+</html>
